@@ -1,2 +1,3 @@
-# fast-recommendation-engine-f2xy
-AI-powered recommendation system for modern development workflows
+# Fast Recommendation Engine F2Xy
+
+A AI-powered recommendation system for modern development workflows.
